@@ -1,0 +1,5 @@
+COMMENT FAIRE
+1. Clic droit sur le zip > Extraire tout.
+2. Dans Jupyter (onglet Home) > Upload > projet_air_qualite.ipynb.
+3. Envoyer aussi AirQualityUCI.csv au meme endroit.
+4. Ouvrir le notebook et faire Maj + Entree cellule par cellule.

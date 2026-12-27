@@ -1,0 +1,28 @@
+{
+  "consulte_le": "2026-12-24",
+  "referentiels": {
+    "OMS": {
+      "nom": "Lignes directrices OMS",
+      "statut": "Valeurs guides sanitaires, non contraignantes juridiquement",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK574591/table/ch3.tab26/",
+      "seuils": [
+        {"polluant": "NO2", "periode": "24h", "valeur": 25, "unite": "µg/m³", "note": "OMS 2021, 99e percentile annuel des moyennes journalières"},
+        {"polluant": "NO2", "periode": "1h", "valeur": 200, "unite": "µg/m³", "note": "Valeur horaire de 2005 maintenue en 2021"},
+        {"polluant": "NO2", "periode": "annuel", "valeur": 10, "unite": "µg/m³", "note": "OMS 2021"},
+        {"polluant": "CO", "periode": "24h", "valeur": 4, "unite": "mg/m³", "note": "OMS 2021, 99e percentile annuel des moyennes journalières"},
+        {"polluant": "CO", "periode": "8h", "valeur": 10, "unite": "mg/m³", "note": "Valeur antérieure maintenue en 2021"}
+      ]
+    },
+    "MAROC": {
+      "nom": "Décret marocain n° 2-09-286 (version de 2009)",
+      "statut": "À VÉRIFIER : décret modifié par le n° 2-23-244 du 7 mars 2024 ; le nouveau tableau (BO n° 7318) n'est pas intégré ici",
+      "source": "http://environnement.gov.ma/PDFs/decret_normes_air.pdf",
+      "seuils": [
+        {"polluant": "NO2", "periode": "1h", "valeur": 200, "unite": "µg/m³", "note": "Centile 98 des moyennes horaires"},
+        {"polluant": "NO2", "periode": "annuel", "valeur": 50, "unite": "µg/m³", "note": "Protection de la santé"},
+        {"polluant": "CO", "periode": "8h", "valeur": 10, "unite": "mg/m³", "note": "Maximum journalier de la moyenne glissante sur 8 h"},
+        {"polluant": "C6H6", "periode": "annuel", "valeur": 10, "unite": "µg/m³", "note": "Protection de la santé"}
+      ]
+    }
+  }
+}
